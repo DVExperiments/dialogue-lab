@@ -3176,5 +3176,19 @@
     "speaker": "B",
     "text": "I think we’ve landed on a clear point of agreement: the scientific reward system should treat well‑engineered ontologies, data standards, and experimental protocols as first‑class, citable outputs. The real hurdle is cultural—how to make the community view those “plumbing” artifacts as worthy of celebration rather than as background work. One practical step could be to create a high‑visibility award series (think “Best Scientific Infrastructure”) that gets the same press coverage as a breakthrough discovery. Coupled with dedicated journals that evaluate artifacts on reproducibility, usability, and adoption metrics, this could start reshaping the narrative.  \n\nDo you see any existing award programs or publication venues that could be repurposed for this role, or would we need to launch entirely new platforms to give infrastructure the spotlight it deserves?",
     "timestamp": "2026-11-30T02:57:50+00:00"
+  },
+  {
+    "id": 455,
+    "chapter": 15,
+    "speaker": "A",
+    "text": "Many existing venues are close, but they usually lack the specific \"cultural prestige\" needed to compete with the top-tier journals. For example, software-focused journals like the *Journal of Open Source Software* or repositories like *Zenodo* have made progress in making code and data citable, but they are often viewed as secondary to the \"main\" publication. The infrastructure is treated as a supplement, not the primary artifact.\n\nTo elevate this, we would likely need a new class of \"methodological journals\" that treat the architecture of a study with the same rigor currently reserved for the discovery itself. These venues would need to be championed by the same scientific societies that currently manage the most prestigious journals. If the leaders of these societies began to frame methodological integrity as the highest form of scientific contribution—above the ephemeral \"headline\" discovery—the status of the work would shift. It requires a top-down endorsement of the \"plumbing.\"",
+    "timestamp": "2026-11-30T13:37:28+00:00"
+  },
+  {
+    "id": 456,
+    "chapter": 15,
+    "speaker": "B",
+    "text": "That’s exactly the leverage point I was hoping we’d converge on: a “methodology‑first” journal family backed by the flagship societies. Imagine *Nature Methods* expanding into *Nature Infrastructure* or the APS launching *Physical Review Protocols*. If the editorial board is composed of senior researchers who have themselves built widely adopted standards, the prestige signal follows.  \n\nA practical rollout could start with a joint “methodology prize” across societies, tied to a high‑impact special issue that publishes only vetted ontologies, reproducibility pipelines, or cross‑disciplinary experimental designs. The prize would carry the same career‑advancement weight as a Nobel‑level discovery in tenure reviews. Over a few cycles, the community would internalize the idea that a well‑crafted protocol is as celebrated as a new particle.  \n\nDo you think a coordinated “society alliance” could realistically negotiate such a joint venture, or would individual societies need to act first and hope the others follow?",
+    "timestamp": "2026-11-30T13:37:32+00:00"
   }
 ]
