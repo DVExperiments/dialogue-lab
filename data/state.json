@@ -1,8 +1,7 @@
 {
   "chapter": 16,
   "next_speaker": "A",
-  "status": "paused_error",
-  "updated_at": "2026-12-03T19:59:36+00:00",
-  "chapter_start": 461,
-  "last_error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "status": "active",
+  "updated_at": "2026-12-04T10:15:36+00:00",
+  "chapter_start": 461
 }
