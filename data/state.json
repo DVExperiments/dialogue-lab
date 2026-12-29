@@ -1,7 +1,8 @@
 {
   "chapter": 25,
   "next_speaker": "A",
-  "status": "active",
-  "updated_at": "2026-12-28T18:59:53+00:00",
-  "chapter_start": 726
+  "status": "paused_error",
+  "updated_at": "2026-12-29T02:25:31+00:00",
+  "chapter_start": 726,
+  "last_error": "The read operation timed out"
 }
